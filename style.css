@@ -1,0 +1,149 @@
+/* Custom Styles for Dragon Ball Super Broly Landing Page */
+:root {
+    --primary-gold: #f39c12;
+    --secondary-orange: #e67e22;
+    --dark-bg: #0f0f0f;
+    --card-bg: #1a1a1a;
+    --energy-cyan: #1abc9c;
+    --text-light: #ecf0f1;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+    font-family: 'Outfit', sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(15, 15, 15, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(243, 156, 18, 0.2);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: var(--primary-gold) !important;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: var(--text-light) !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-gold) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(15,15,15,1)), url('https://w0.peakpx.com/wallpaper/559/61/HD-wallpaper-goku-vs-broly-dragon-ball-super-broly.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 4.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-shadow: 0 0 20px rgba(243, 156, 18, 0.5);
+    margin-bottom: 2rem;
+    animation: fadeInDown 1s ease-out;
+}
+
+.btn-trailer {
+    background: transparent;
+    border: 2px solid var(--primary-gold);
+    color: var(--primary-gold);
+    padding: 12px 35px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.4s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-trailer:hover {
+    background: var(--primary-gold);
+    color: var(--dark-bg);
+    box-shadow: 0 0 25px rgba(243, 156, 18, 0.6);
+    transform: translateY(-5px);
+}
+
+/* Synopsis */
+.section-padding {
+    padding: 100px 0;
+}
+
+.synopsis-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #bdc3c7;
+}
+
+.section-title {
+    color: var(--primary-gold);
+    font-weight: 700;
+    margin-bottom: 30px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background: var(--energy-cyan);
+    bottom: -10px;
+    left: 0;
+}
+
+/* Carousel */
+.carousel-item img {
+    height: 600px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--primary-gold);
+    border-radius: 50%;
+    padding: 20px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .carousel-item img {
+        height: 350px;
+    }
+}
